@@ -11,29 +11,26 @@ body{font-family:Arial,sans-serif;margin:0;color:#16251b;background:linear-gradi
 body::before,body::after{content:"";position:fixed;border-radius:50%;filter:blur(70px);z-index:-1;opacity:.65}
 body::before{width:420px;height:420px;background:#7ee2a0;top:-120px;left:-120px}
 body::after{width:380px;height:380px;background:#8fd0ff;bottom:-120px;right:-100px}
-header{position:sticky;top:14px;z-index:10;max-width:1120px;margin:14px auto 0;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7);border-radius:20px;box-shadow:0 8px 32px rgba(20,80,40,.12)}
+header{position:sticky;top:14px;z-index:10;max-width:1120px;margin:14px auto 0;padding:16px 24px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,.55);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7);border-radius:20px;box-shadow:0 8px 32px rgba(20,80,40,.12)}
 .logo{font-size:24px;font-weight:bold;color:#0f6b32;text-decoration:none}
 nav a{margin-left:18px;text-decoration:none;color:#24352a;font-weight:bold}
-nav a:hover{color:#0f6b32}
 .hero{max-width:1120px;margin:28px auto 0;padding:0 16px}
 .hero-box{position:relative;border-radius:28px;overflow:hidden;box-shadow:0 20px 50px rgba(20,80,40,.22)}
 .hero-box img{width:100%;height:480px;object-fit:cover;display:block}
 .hero-text{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px;background:linear-gradient(rgba(6,40,20,.25),rgba(6,40,20,.62));color:#fff}
-.hero-text h1{font-size:52px;line-height:1.1;margin:0;text-shadow:0 4px 20px rgba(0,0,0,.35)}
+.hero-text h1{font-size:52px;line-height:1.1;margin:0}
 .hero-text p{font-size:19px;max-width:650px;line-height:1.6}
-.btn{background:rgba(255,255,255,.22);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.65);color:#fff;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:bold;box-shadow:0 8px 24px rgba(0,0,0,.18)}
-.btn:hover{background:#16803c}
+.btn{background:rgba(255,255,255,.22);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.65);color:#fff;padding:15px 30px;border-radius:30px;text-decoration:none;font-weight:bold}
 .section-title{text-align:center;margin:54px 16px 6px;font-size:34px;color:#123d22}
 .section-sub{text-align:center;color:#5a6b5f;margin:0 16px}
 .posts{max-width:1120px;margin:30px auto 10px;padding:0 16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
-.card{background:rgba(255,255,255,.58);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.75);border-radius:24px;overflow:hidden;box-shadow:0 12px 36px rgba(20,80,40,.14);transition:.25s}
-.card:hover{transform:translateY(-8px);box-shadow:0 22px 44px rgba(20,80,40,.22)}
+.card{background:rgba(255,255,255,.58);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.75);border-radius:24px;overflow:hidden;box-shadow:0 12px 36px rgba(20,80,40,.14);transition:.25s}
+.card:hover{transform:translateY(-8px)}
 .card img{width:100%;height:200px;object-fit:cover;display:block}
 .card-body{padding:24px}
 .card span{color:#0f6b32;font-weight:bold;font-size:13px;letter-spacing:1px}
 .card h3{margin:10px 0;font-size:22px;line-height:1.35}
 .card h3 a{color:#16251b;text-decoration:none}
-.card h3 a:hover{color:#0f6b32}
 .card p{color:#55665a;line-height:1.65}
 .read{font-weight:bold;color:#0f6b32;text-decoration:none}
 footer{max-width:1120px;margin:50px auto 24px;padding:28px 20px;text-align:center;color:#5a6b5f;background:rgba(255,255,255,.5);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7);border-radius:20px;font-size:14px}
@@ -47,67 +44,137 @@ footer a{color:#0f6b32;text-decoration:none;font-weight:bold}
 <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
 </header>
 
-<section class="hero">
-<div class="hero-box">
+<section class="hero"><div class="hero-box">
 <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?q=80&w=1600&auto=format&fit=crop" alt="Woman sleeping peacefully">
 <div class="hero-text">
 <h1>Sleep Better.<br>Lose Weight Naturally.</h1>
 <p>Simple, science-backed habits to fix your sleep, control cravings, and lose belly fat without extreme diets.</p>
 <a class="btn" href="why-poor-sleep-makes-you-gain-belly-fat.html">Start Reading →</a>
-</div>
-</div>
-</section>
+</div></div></section>
 
 <h2 class="section-title">Latest Articles</h2>
 <p class="section-sub">Practical guides you can use tonight.</p>
-
-<section class="posts">
-
-<div class="card"><img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?q=80&w=1000&auto=format&fit=crop" alt="Sleep and weight"><div class="card-body"><span>SLEEP + WEIGHT</span><h3><a href="why-poor-sleep-makes-you-gain-belly-fat.html">Why Poor Sleep Makes You Gain Belly Fat</a></h3><p>When you sleep less, your hunger hormones go crazy. Here is what happens inside your body.</p><a class="read" href="why-poor-sleep-makes-you-gain-belly-fat.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?q=80&w=1000&auto=format&fit=crop" alt="Alarm clock at night"><div class="card-body"><span>SLEEP TIPS</span><h3><a href="why-do-i-wake-up-at-3-am.html">Why Do I Wake Up at 3 AM Every Night?</a></h3><p>The common reasons you wake up at night and simple fixes that actually help.</p><a class="read" href="why-do-i-wake-up-at-3-am.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1000&auto=format&fit=crop" alt="Healthy food"><div class="card-body"><span>WEIGHT LOSS</span><h3><a href="7-night-habits-that-stop-weight-loss.html">7 Night Habits That Stop Weight Loss</a></h3><p>You may be dieting all day, but these night habits are silently ruining your progress.</p><a class="read" href="7-night-habits-that-stop-weight-loss.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?q=80&w=1000&auto=format&fit=crop" alt="Fall asleep fast"><div class="card-body"><span>SLEEP TIPS</span><h3><a href="how-to-fall-asleep-fast.html">How to Fall Asleep Fast: 9 Tips That Actually Work</a></h3><p>Lying awake for hours? These simple habits help you fall asleep faster tonight.</p><a class="read" href="how-to-fall-asleep-fast.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?q=80&w=1000&auto=format&fit=crop" alt="Morning sunlight"><div class="card-body"><span>SLEEP TIPS</span><h3><a href="why-am-i-always-tired-after-8-hours-of-sleep.html">Why Am I Always Tired After 8 Hours of Sleep?</a></h3><p>Sleeping enough but still exhausted? The problem is sleep quality, not quantity.</p><a class="read" href="why-am-i-always-tired-after-8-hours-of-sleep.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?q=80&w=1000&auto=format&fit=crop" alt="Relaxing morning"><div class="card-body"><span>SLEEP BASICS</span><h3><a href="how-much-sleep-do-you-really-need.html">How Much Sleep Do You Really Need?</a></h3><p>Is 6 hours enough? What science says for every age group.</p><a class="read" href="how-much-sleep-do-you-really-need.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?q=80&w=1000&auto=format&fit=crop" alt="Healthy evening food"><div class="card-body"><span>FOOD + SLEEP</span><h3><a href="best-foods-to-eat-before-bed.html">9 Best Foods to Eat Before Bed for Better Sleep</a></h3><p>Some evening foods help you sleep deeper. Here are the best options.</p><a class="read" href="best-foods-to-eat-before-bed.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1000&auto=format&fit=crop" alt="Coffee"><div class="card-body"><span>FOOD + SLEEP</span><h3><a href="foods-that-ruin-your-sleep.html">7 Foods and Drinks That Ruin Your Sleep</a></h3><p>Your evening chai, spicy dinner, or chocolate may be keeping you awake.</p><a class="read" href="foods-that-ruin-your-sleep.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=1000&auto=format&fit=crop" alt="Healthy salad"><div class="card-body"><span>WEIGHT LOSS</span><h3><a href="how-to-stop-late-night-snacking.html">How to Stop Late Night Snacking for Good</a></h3><p>Not hungry, just bored? Here is how to break the night snacking habit.</p><a class="read" href="how-to-stop-late-night-snacking.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?q=80&w=1000&auto=format&fit=crop" alt="Walking at sunset"><div class="card-body"><span>WEIGHT LOSS</span><h3><a href="walking-after-dinner-benefits.html">Walking After Dinner: Small Habit, Big Results</a></h3><p>A 10-minute walk after dinner can improve blood sugar, digestion, and sleep.</p><a class="read" href="walking-after-dinner-benefits.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=1000&auto=format&fit=crop" alt="Home workout"><div class="card-body"><span>WEIGHT LOSS</span><h3><a href="why-you-gain-weight-even-when-eating-less.html">Why You Gain Weight Even When Eating Less</a></h3><p>Eating less but gaining more? Sleep, stress, and hormones may be the reason.</p><a class="read" href="why-you-gain-weight-even-when-eating-less.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1000&auto=format&fit=crop" alt="Yoga and calm"><div class="card-body"><span>STRESS + WEIGHT</span><h3><a href="how-stress-makes-you-gain-belly-fat.html">How Stress Makes You Gain Belly Fat</a></h3><p>Cortisol, cravings, and belly fat: the stress connection explained simply.</p><a class="read" href="how-stress-makes-you-gain-belly-fat.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?q=80&w=1000&auto=format&fit=crop" alt="Natural remedies"><div class="card-body"><span>SLEEP TIPS</span><h3><a href="magnesium-for-sleep-does-it-work.html">Magnesium for Sleep: Does It Really Work?</a></h3><p>Everyone is talking about magnesium. Here is what the evidence actually says.</p><a class="read" href="magnesium-for-sleep-does-it-work.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1520206183501-b80df61043c7?q=80&w=1000&auto=format&fit=crop" alt="Afternoon nap"><div class="card-body"><span>SLEEP BASICS</span><h3><a href="are-naps-good-or-bad-for-you.html">Are Naps Good or Bad for You?</a></h3><p>A short nap can help, a long one can ruin your night. Here is the right way.</p><a class="read" href="are-naps-good-or-bad-for-you.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?q=80&w=1000&auto=format&fit=crop" alt="Phone at night"><div class="card-body"><span>SLEEP TIPS</span><h3><a href="phone-before-bed-ruining-your-sleep.html">Is Your Phone Before Bed Ruining Your Sleep?</a></h3><p>Blue light, scrolling, and your brain: what really happens at night.</p><a class="read" href="phone-before-bed-ruining-your-sleep.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=1000&auto=format&fit=crop" alt="Planning routine"><div class="card-body"><span>SLEEP TIPS</span><h3><a href="how-to-fix-your-sleep-schedule.html">How to Fix Your Sleep Schedule in 7 Days</a></h3><p>Sleeping at 3 am and waking at noon? Reset your body clock step by step.</p><a class="read" href="how-to-fix-your-sleep-schedule.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1482049016688-2d3e1b31122?q=80&w=1000&auto=format&fit=crop" alt="Healthy breakfast"><div class="card-body"><span>WEIGHT LOSS</span><h3><a href="high-protein-breakfast-ideas.html">10 High-Protein Breakfast Ideas for Weight Loss</a></h3><p>Start your day full and stay full. Simple breakfasts that control cravings.</p><a class="read" href="high-protein-breakfast-ideas.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1540189549336-e6e99c629fe0?q=80&w=1000&auto=format&fit=crop" alt="Healthy bowl"><div class="card-body"><span>FOOD + SLEEP</span><h3><a href="intermittent-fasting-and-sleep.html">Intermittent Fasting and Sleep: What to Know</a></h3><p>Does fasting help or hurt your sleep? Timing makes all the difference.</p><a class="read" href="intermittent-fasting-and-sleep.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?q=80&w=1000&auto=format&fit=crop" alt="Sleeping"><div class="card-body"><span>SLEEP HEALTH</span><h3><a href="signs-you-might-have-sleep-apnea.html">7 Signs You Might Have Sleep Apnea</a></h3><p>Loud snoring and morning headaches are not normal. Know the warning signs.</p><a class="read" href="signs-you-might-have-sleep-apnea.html">Read Article →</a></div></div>
-
-<div class="card"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1000&auto=format&fit=crop" alt="Cozy bedroom"><div class="card-body"><span>SLEEP TIPS</span><h3><a href="best-bedroom-temperature-for-sleep.html">The Best Bedroom Temperature for Deep Sleep</a></h3><p>Too hot or too cold can wake you all night. Here is the ideal range.</p><a class="read" href="best-bedroom-temperature-for-sleep.html">Read Article →</a></div></div>
-
-</section>
+<section class="posts" id="posts"></section>
 
 <footer>
 <a href="about.html">About</a> | <a href="privacy.html">Privacy Policy</a> | <a href="contact.html">Contact</a>
 <p>© 2026 Health Get Smart. All rights reserved.</p>
 </footer>
+
+<script>
+const imgs=[
+"photo-1541781774459-bb2af2f05b55","photo-1501139083538-0139583c060f","photo-1490645935967-10de6ba17061","photo-1519689680058-324335c77eba","photo-1470252649378-9c29740c9fa8",
+"photo-1506126613408-eca07ce68773","photo-1493770348161-369560ae357d","photo-1495474472287-4d71bcdd2085","photo-1512621776951-a57141f2eefd","photo-1476480862126-209bfaa8edc8",
+"photo-1571019613454-1cb2f99b2d8b","photo-1544367567-0f2fcb009e0b","photo-1512941937669-90a1b58e7e9c","photo-1506784983877-45594efa4cbe","photo-1505693416388-ac5ce068fe85"];
+const posts=[
+["Why Poor Sleep Makes You Gain Belly Fat","SLEEP + WEIGHT","When you sleep less, your hunger hormones go crazy. Here is what happens inside your body."],
+["Why Do I Wake Up at 3 AM Every Night","SLEEP TIPS","The common reasons you wake up at night and simple fixes that actually help."],
+["7 Night Habits That Stop Weight Loss","WEIGHT LOSS","You may be dieting all day, but these night habits are silently ruining your progress."],
+["How to Fall Asleep Fast 9 Tips That Actually Work","SLEEP TIPS","Lying awake for hours? These simple habits help you fall asleep faster tonight."],
+["Why Am I Always Tired After 8 Hours of Sleep","SLEEP TIPS","Sleeping enough but still exhausted? The problem is sleep quality, not quantity."],
+["How Much Sleep Do You Really Need","SLEEP BASICS","Is 6 hours enough? What science says for every age group."],
+["9 Best Foods to Eat Before Bed for Better Sleep","FOOD + SLEEP","Some evening foods help you sleep deeper. Here are the best options."],
+["7 Foods and Drinks That Ruin Your Sleep","FOOD + SLEEP","Your evening coffee, spicy dinner, or chocolate may be keeping you awake."],
+["How to Stop Late Night Snacking for Good","WEIGHT LOSS","Not hungry, just bored? Here is how to break the night snacking habit."],
+["Walking After Dinner Small Habit Big Results","WEIGHT LOSS","A 10 minute walk after dinner can improve blood sugar, digestion, and sleep."],
+["Why You Gain Weight Even When Eating Less","WEIGHT LOSS","Eating less but gaining more? Sleep, stress, and hormones may be the reason."],
+["How Stress Makes You Gain Belly Fat","STRESS + WEIGHT","Cortisol, cravings, and belly fat: the stress connection explained simply."],
+["Magnesium for Sleep Does It Really Work","SLEEP TIPS","Everyone is talking about magnesium. Here is what the evidence actually says."],
+["Are Naps Good or Bad for You","SLEEP BASICS","A short nap can help, a long one can ruin your night. Here is the right way."],
+["Is Your Phone Before Bed Ruining Your Sleep","SLEEP TIPS","Blue light, scrolling, and your brain: what really happens at night."],
+["How to Fix Your Sleep Schedule in 7 Days","SLEEP TIPS","Sleeping at 3 am and waking at noon? Reset your body clock step by step."],
+["10 High Protein Breakfast Ideas for Weight Loss","WEIGHT LOSS","Start your day full and stay full. Simple breakfasts that control cravings."],
+["Intermittent Fasting and Sleep What to Know","FOOD + SLEEP","Does fasting help or hurt your sleep? Timing makes all the difference."],
+["7 Signs You Might Have Sleep Apnea","SLEEP HEALTH","Loud snoring and morning headaches are not normal. Know the warning signs."],
+["The Best Bedroom Temperature for Deep Sleep","SLEEP TIPS","Too hot or too cold can wake you all night. Here is the ideal range."],
+["Why You Wake Up Hungry in the Middle of the Night","SLEEP + WEIGHT","Waking up hungry is a sign your dinner or sleep needs fixing."],
+["How to Lose Belly Fat Without Going to the Gym","WEIGHT LOSS","No gym, no problem. Daily habits that shrink belly fat at home."],
+["What Happens to Your Body When You Sleep 5 Hours a Night","SLEEP HEALTH","One week of short sleep changes your brain, mood, and waistline."],
+["Best Time to Eat Dinner for Weight Loss","FOOD + SLEEP","Eating dinner earlier can change your sleep and your weight."],
+["How to Stop Snoring Naturally","SLEEP HEALTH","Simple changes that reduce snoring without expensive devices."],
+["Why Caffeine Affects Some People More Than Others","FOOD + SLEEP","One cup keeps you awake all night? Here is why."],
+["10 Minute Night Routine for Deep Sleep","SLEEP TIPS","A simple routine that tells your brain the day is over."],
+["How to Wake Up Early Without Feeling Tired","SLEEP TIPS","Waking up early is easy when your nights are right."],
+["Sugar Cravings at Night How to Control Them","WEIGHT LOSS","Why you crave sweets after dinner and how to stop."],
+["Does Eating Late at Night Make You Fat","FOOD + SLEEP","The truth about late dinners, calories, and your body clock."],
+["How Blue Light Glasses Affect Your Sleep","SLEEP TIPS","Do they work or is it just marketing?"],
+["Best Sleeping Position for Back Pain","SLEEP HEALTH","Your sleep position can fix or worsen your back pain."],
+["Why You Feel Sleepy After Eating Lunch","FOOD + SLEEP","The afternoon crash explained, and how to avoid it."],
+["How to Lose Weight While Sleeping Better","SLEEP + WEIGHT","Sleep is not lazy. It is part of your weight loss plan."],
+["Melatonin Supplements Safe or Risky","SLEEP TIPS","What melatonin does, who needs it, and who should avoid it."],
+["How Exercise Affects Your Sleep","SLEEP + WEIGHT","Morning or evening workout? Timing matters for sleep."],
+["7 Morning Habits That Help You Sleep at Night","SLEEP TIPS","Good sleep starts in the morning, not at bedtime."],
+["Why Your Mind Races at Night","SLEEP TIPS","Overthinking in bed is common. Here is how to quiet it."],
+["How Much Water Should You Drink Before Bed","FOOD + SLEEP","Too much wakes you up, too little dehydrates you."],
+["Protein Before Bed Good or Bad","FOOD + SLEEP","A protein snack at night may help muscles and sleep."],
+["How to Sleep Better in a Noisy House","SLEEP TIPS","Earplugs, white noise, and other tricks that work."],
+["Weight Loss Plateau How to Break It","WEIGHT LOSS","Stuck at the same weight for weeks? Try these fixes."],
+["Why Sleep Deprivation Makes You Eat More","SLEEP + WEIGHT","Tired brains want junk food. The science is clear."],
+["Best Teas to Drink Before Bed","FOOD + SLEEP","Chamomile and other teas that help you relax."],
+["How to Stop Checking Your Phone at Night","SLEEP TIPS","Break the 2 am scrolling habit for good."],
+["Dreams Why We Dream and What They Mean","SLEEP BASICS","What science knows about dreams, in simple words."],
+["How to Sleep on a Hot Night Without AC","SLEEP TIPS","Stay cool and sleep well, even in summer."],
+["Is Sleeping With a Fan On Bad for You","SLEEP BASICS","Dry throat, dust, and the truth about fans."],
+["How Alcohol Really Affects Your Sleep","FOOD + SLEEP","It helps you fall asleep but ruins your sleep quality."],
+["Breakfast Mistakes That Make You Gain Weight","WEIGHT LOSS","Your healthy breakfast may not be so healthy."],
+["How to Build a Night Routine You Will Stick To","SLEEP TIPS","Small steps, same order, every night."],
+["Why You Sweat at Night","SLEEP HEALTH","Night sweats have many causes. Know when to see a doctor."],
+["Sleep and Memory Why Rest Makes You Smarter","SLEEP BASICS","Your brain files memories while you sleep."],
+["How to Reduce Belly Bloating Overnight","WEIGHT LOSS","Wake up feeling lighter with these evening habits."],
+["Best Snacks for Weight Loss at Night","WEIGHT LOSS","Hungry before bed? Choose these instead of chips."],
+["Why Teenagers Sleep So Late","SLEEP BASICS","It is biology, not laziness. Here is the science."],
+["How Shift Work Affects Sleep and Weight","SLEEP HEALTH","Night shift workers face real health risks. Here is help."],
+["White Noise Does It Help You Sleep","SLEEP TIPS","Why steady sound helps some people sleep deeper."],
+["How to Sleep Better When You Are Sick","SLEEP HEALTH","Rest is medicine. Make it easier when you are ill."],
+["Walking 10000 Steps Does It Help Weight Loss","WEIGHT LOSS","How many steps you really need to lose weight."],
+["Why You Grind Your Teeth at Night","SLEEP HEALTH","Stress, sleep, and your jaw: what to do about it."],
+["How to Make Your Bedroom Sleep Friendly","SLEEP TIPS","Dark, cool, quiet, and boring. That is the goal."],
+["Eating Spicy Food at Night and Your Sleep","FOOD + SLEEP","Spice, reflux, and broken sleep are connected."],
+["How Sleep Affects Your Skin","SLEEP HEALTH","Beauty sleep is real. Here is what happens overnight."],
+["Best Time to Exercise for Weight Loss","WEIGHT LOSS","Morning vs evening workouts, compared honestly."],
+["Why You Wake Up With a Headache","SLEEP HEALTH","Morning headaches often start with poor sleep."],
+["How to Stop Overeating at Dinner","WEIGHT LOSS","Simple plate and portion tricks that work."],
+["Chamomile Tea for Sleep Does It Work","FOOD + SLEEP","The evidence behind this famous bedtime tea."],
+["How Long Should You Nap","SLEEP BASICS","20 minutes or 90 minutes? The nap sweet spots."],
+["Sleep Debt Can You Catch Up on Weekends","SLEEP BASICS","Sleeping in helps a little, but not as much as you think."],
+["Why Cold Showers Affect Sleep and Energy","SLEEP TIPS","Cold in the morning, warm at night. Here is why."],
+["How to Lose Face Fat Naturally","WEIGHT LOSS","Face fat follows body fat, sleep, and water retention."],
+["Best Pillow for Neck Pain and Sleep","SLEEP HEALTH","The wrong pillow can ruin your whole night."],
+["Why You Talk in Your Sleep","SLEEP BASICS","Sleep talking is common and usually harmless."],
+["How Sugar Affects Your Sleep","FOOD + SLEEP","Sweet evenings often mean restless nights."],
+["Mindful Eating for Weight Loss Beginners Guide","WEIGHT LOSS","Slow down, taste your food, eat less naturally."],
+["How to Sleep After a Night Shift","SLEEP HEALTH","A practical guide for night workers."],
+["Why Your Legs Feel Restless at Night","SLEEP HEALTH","Restless legs can steal your sleep. Know the signs."],
+["Herbal Remedies for Sleep What Works","SLEEP TIPS","Valerian, lavender, and other natural options."],
+["How to Drink More Water Every Day","WEIGHT LOSS","Hydration helps hunger, energy, and skin."],
+["Sleeping on Your Left Side Benefits","SLEEP HEALTH","Digestion, reflux, and heart health explained."],
+["Why You Feel Dizzy When You Wake Up","SLEEP HEALTH","Standing up too fast is only one possible cause."],
+["How to Plan Healthy Dinners for the Week","WEIGHT LOSS","Simple weekly planning that saves money and calories."],
+["Bedtime Yoga Poses for Better Sleep","SLEEP TIPS","Gentle stretches that calm your body and mind."],
+["Why Noise Wakes Some People and Not Others","SLEEP BASICS","Light sleepers are wired differently."],
+["How Fiber Helps Weight Loss and Sleep","FOOD + SLEEP","Fiber feeds your gut and steadies blood sugar."],
+["What Is Deep Sleep and How to Get More","SLEEP BASICS","Deep sleep is where your body repairs itself."],
+["What Is REM Sleep and Why It Matters","SLEEP BASICS","Dream sleep supports memory and mood."],
+["How to Track Your Sleep Without a Smartwatch","SLEEP TIPS","Simple ways to understand your sleep for free."],
+["Are Sleep Trackers Accurate","SLEEP BASICS","What your watch can and cannot tell you."],
+["How to Stop Eating Junk Food","WEIGHT LOSS","Cravings are habits. Habits can be changed."],
+["Best Fruits to Eat at Night","FOOD + SLEEP","Some fruits may even help you sleep."],
+["Why Bananas Before Bed Help Some People Sleep","FOOD + SLEEP","Magnesium, potassium, and tryptophan explained."],
+["How to Sleep With Anxiety","SLEEP HEALTH","Calm your mind when worries will not stop."],
+["Weight Loss Myths That Waste Your Time","WEIGHT LOSS","Detox teas and spot reduction do not work."],
+["How Gut Health Affects Sleep","SLEEP HEALTH","Your gut and brain talk all night."],
+["Probiotics and Sleep Is There a Link","FOOD + SLEEP","New research on gut bacteria and rest."],
+["How to Create a Morning Routine for Energy","SLEEP TIPS","Start strong and sleep better at night."],
+["Why You Need a Wind Down Hour","SLEEP TIPS","The last hour of your day decides your night."],
+["Simple Breathing Exercises to Fall Asleep","SLEEP TIPS","Slow breathing is a free sleep tool."],
+["How to Maintain Weight Loss Long Term","WEIGHT LOSS","Losing weight is half the job. Keeping it off is the rest."]
+];
+function slug(t){return t.toLowerCase().replace(/[^a-z0-9 ]/g,"").trim().replace(/ +/g,"-")+".html"}
+document.getElementById("posts").innerHTML=posts.slice(0,4).map(function(p,i){
+const link=slug(p[0]);
+const img="https://images.unsplash.com/"+imgs[i%imgs.length]+"?q=80&w=1000&auto=format&fit=crop";
+return '<div class="card"><img src="'+img+'" alt="'+p[0]+'"><div class="card-body"><span>'+p[1]+'</span><h3><a href="'+link+'">'+p[0]+'</a></h3><p>'+p[2]+'</p><a class="read" href="'+link+'">Read Article →</a></div></div>';
+}).join("");
+</script>
 </body>
 </html>
