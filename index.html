@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Health Get Smart | Simple Health Tips That Actually Work</title>
-<meta name="description" content="Simple, practical health tips about sleep, weight loss, energy, and healthy habits. No complicated science, just what works.">
+<meta name="description" content="Simple, practical health tips about sleep, weight loss, energy, and healthy habits.">
 <style>
 *{box-sizing:border-box}
 body{font-family:Arial,sans-serif;margin:0;color:#16251b;background:linear-gradient(135deg,#dff5e5 0%,#f7fff8 45%,#e3f2ff 100%);min-height:100vh;line-height:1.7}
@@ -17,14 +17,14 @@ nav a{margin-left:18px;text-decoration:none;color:#24352a;font-weight:bold}
 .section{max-width:1120px;margin:30px auto;padding:0 6px}
 .section h2{font-size:30px;margin:0 0 20px;color:#123d22}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
-.card{background:rgba(255,255,255,.65);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.75);border-radius:22px;overflow:hidden;text-decoration:none;transition:.25s;box-shadow:0 10px 30px rgba(20,80,40,.10)}
+.card{background:rgba(255,255,255,.65);border:1px solid rgba(255,255,255,.75);border-radius:22px;overflow:hidden;text-decoration:none;transition:.25s;box-shadow:0 10px 30px rgba(20,80,40,.10)}
 .card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(20,80,40,.18)}
 .card img{width:100%;height:200px;object-fit:cover;display:block}
 .card div{padding:22px}
 .card span{color:#0f6b32;font-weight:bold;font-size:12px;letter-spacing:1px}
 .card h3{margin:10px 0 8px;font-size:21px;line-height:1.35;color:#16251b}
 .card p{margin:0;color:#4a5d50;font-size:15px}
-footer{max-width:1120px;margin:10px auto 24px;padding:28px 20px;text-align:center;color:#5a6b5f;background:rgba(255,255,255,.5);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7);border-radius:20px;font-size:14px}
+footer{max-width:1120px;margin:10px auto 24px;padding:28px 20px;text-align:center;color:#5a6b5f;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.7);border-radius:20px;font-size:14px}
 footer a{color:#0f6b32;text-decoration:none;font-weight:bold}
 @media(max-width:640px){.hero{margin:20px 12px 10px;padding:38px 22px}.hero h1{font-size:34px}header{margin:10px 12px 0}.logo{font-size:20px}nav a{margin-left:10px;font-size:14px}.section{margin:24px 12px}}
 </style>
@@ -34,35 +34,166 @@ footer a{color:#0f6b32;text-decoration:none;font-weight:bold}
 <a class="logo" href="index.html">🌿 Health Get Smart</a>
 <nav><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
 </header>
-
 <section class="hero">
 <h1>Simple Health Tips That Actually Work</h1>
 <p>No complicated science and no expensive products. Just clear, practical advice about sleep, weight, energy, and everyday health.</p>
 </section>
-
 <section class="section">
 <h2>Latest Articles</h2>
 <div class="grid" id="posts"></div>
 </section>
-
 <footer>
 <a href="about.html">About</a> | <a href="privacy.html">Privacy Policy</a> | <a href="contact.html">Contact</a>
 <p>© 2026 Health Get Smart. All rights reserved.</p>
 </footer>
-
 <script>
-// Every article has its own unique, relevant Unsplash image.
-// New articles get a new image added here. Images are never repeated.
-const posts = [
-["Why Poor Sleep Makes You Gain Belly Fat","SLEEP + WEIGHT","Poor sleep raises hunger hormones and belly fat storage. Here is the simple fix.","why-poor-sleep-makes-you-gain-belly-fat.html","photo-1541781774459-bb2af2f05b55"],
-["Why Do I Wake Up at 3 AM Every Night?","SLEEP TIPS","Waking up at 3 AM is common and usually fixable. Here are the real causes.","why-do-i-wake-up-at-3-am-every-night.html","photo-1501139083538-0139583c060f"],
-["7 Night Habits That Stop Weight Loss","WEIGHT LOSS","Small night habits can quietly block your weight loss. Fix these 7 first.","7-night-habits-that-stop-weight-loss.html","photo-1490645935967-10de6ba17061"],
-["How to Fall Asleep Fast: 9 Tips That Actually Work","SLEEP TIPS","Struggling to fall asleep? These 9 simple tips help you drift off faster.","how-to-fall-asleep-fast-9-tips-that-actually-work.html","photo-1519689680058-324335c77eba"],
-["Why Am I Always Tired After 8 Hours of Sleep?","SLEEP TIPS","Sleeping 8 hours but still tired? Your sleep quality may be the problem.","why-am-i-always-tired-after-8-hours-of-sleep.html","photo-1470252649378-9c29740c9fa8"]
+// ===== SIRF YE NUMBER BADALNA HAI =====
+// Jitne articles publish ho jayen, utna number likh do.
+const PUBLISHED = 6;
+
+// 100 articles: Title | Category
+const articles = [
+"Why Poor Sleep Makes You Gain Belly Fat|SLEEP + WEIGHT",
+"Why Do I Wake Up at 3 AM Every Night|SLEEP TIPS",
+"7 Night Habits That Stop Weight Loss|WEIGHT LOSS",
+"How to Fall Asleep Fast 9 Tips That Actually Work|SLEEP TIPS",
+"Why Am I Always Tired After 8 Hours of Sleep|SLEEP TIPS",
+"Why You Crave Sugar at Night|FOOD HABITS",
+"Why You Wake Up Hungry at Night|SLEEP TIPS",
+"How Much Water Should You Drink Daily|HEALTHY HABITS",
+"10 Minute Morning Walk Benefits|EXERCISE",
+"Why Belly Fat Is Hard to Lose|WEIGHT LOSS",
+"Best Foods to Eat Before Bed|SLEEP TIPS",
+"Why You Feel Sleepy After Lunch|ENERGY",
+"How to Stop Snoring Naturally|SLEEP TIPS",
+"Protein Breakfast Ideas for Weight Loss|WEIGHT LOSS",
+"Why Your Weight Goes Up Overnight|WEIGHT LOSS",
+"Signs You Are Not Drinking Enough Water|HEALTHY HABITS",
+"How to Fix Your Sleep Schedule|SLEEP TIPS",
+"Walking After Meals Benefits|EXERCISE",
+"Why You Crave Salt|FOOD HABITS",
+"Healthy Snacks That Keep You Full|FOOD HABITS",
+"How Caffeine Affects Your Sleep|SLEEP TIPS",
+"Why You Are Always Hungry|FOOD HABITS",
+"Best Time to Exercise for Weight Loss|EXERCISE",
+"How to Reduce Bloating Fast|GUT HEALTH",
+"Why Screens Ruin Your Sleep|SLEEP TIPS",
+"Morning Habits for More Energy|ENERGY",
+"How Much Sleep Do You Really Need|SLEEP TIPS",
+"Foods That Help You Sleep Better|SLEEP TIPS",
+"Why Stress Makes You Gain Weight|WEIGHT LOSS",
+"How to Lose Weight Without Dieting|WEIGHT LOSS",
+"Benefits of Stretching Every Morning|EXERCISE",
+"Why You Get Headaches in the Morning|HEALTH TIPS",
+"How to Stop Eating Late at Night|FOOD HABITS",
+"Simple Yoga Poses for Better Sleep|SLEEP TIPS",
+"Why Your Metabolism Slows Down|WEIGHT LOSS",
+"Healthy Dinner Ideas for Weight Loss|WEIGHT LOSS",
+"How Sunlight Improves Your Sleep|SLEEP TIPS",
+"Why You Feel Tired All Day|ENERGY",
+"Best Drinks for Better Sleep|SLEEP TIPS",
+"How to Build a Healthy Routine|HEALTHY HABITS",
+"Why Breakfast Matters for Energy|ENERGY",
+"Signs of Vitamin D Deficiency|HEALTH TIPS",
+"How to Improve Gut Health Naturally|GUT HEALTH",
+"Why You Sweat at Night|SLEEP TIPS",
+"Low Calorie Foods That Fill You Up|WEIGHT LOSS",
+"How to Wake Up Early Without Feeling Tired|ENERGY",
+"Benefits of Drinking Warm Water|HEALTHY HABITS",
+"Why Joint Pain Gets Worse at Night|HEALTH TIPS",
+"How to Control Portion Sizes|FOOD HABITS",
+"Evening Routine for Deep Sleep|SLEEP TIPS",
+"Why You Nap and Still Feel Tired|SLEEP TIPS",
+"Best Exercises to Lose Belly Fat|EXERCISE",
+"How Sugar Affects Your Body|FOOD HABITS",
+"Why You Have No Energy to Exercise|ENERGY",
+"Healthy Grocery List for Beginners|FOOD HABITS",
+"How to Sleep Better in Summer|SLEEP TIPS",
+"Why Your Eyes Feel Tired|HEALTH TIPS",
+"Foods to Avoid Before Bed|SLEEP TIPS",
+"How Walking Helps Weight Loss|EXERCISE",
+"Why You Gain Weight on Weekends|WEIGHT LOSS",
+"Simple Meditation for Beginners|MIND + BODY",
+"How to Reduce Stress Naturally|MIND + BODY",
+"Why Your Back Hurts in the Morning|HEALTH TIPS",
+"Best High Protein Foods|FOOD HABITS",
+"How to Stop Overeating|FOOD HABITS",
+"Why Cold Showers Boost Energy|ENERGY",
+"Sleep Positions and Back Pain|SLEEP TIPS",
+"How to Make Healthy Habits Stick|HEALTHY HABITS",
+"Why You Feel Dizzy When Standing Up|HEALTH TIPS",
+"Benefits of Eating Slowly|FOOD HABITS",
+"How to Boost Immunity Naturally|HEALTH TIPS",
+"Why Your Skin Looks Tired|HEALTH TIPS",
+"Best Bedtime Snacks for Sleep|SLEEP TIPS",
+"How Exercise Improves Sleep|SLEEP TIPS",
+"Why You Crave Chocolate|FOOD HABITS",
+"Simple Home Workout for Beginners|EXERCISE",
+"How to Reduce Belly Bloating|GUT HEALTH",
+"Why Alcohol Ruins Your Sleep|SLEEP TIPS",
+"Healthy Habits for Busy People|HEALTHY HABITS",
+"How to Get More Deep Sleep|SLEEP TIPS",
+"Why Your Feet Swell at Night|HEALTH TIPS",
+"Best Fruits for Weight Loss|WEIGHT LOSS",
+"How to Stop Mindless Snacking|FOOD HABITS",
+"Why You Wake Up With Dry Mouth|SLEEP TIPS",
+"Morning Stretch Routine in 5 Minutes|EXERCISE",
+"How Fiber Helps Weight Loss|WEIGHT LOSS",
+"Why You Feel Cold All the Time|HEALTH TIPS",
+"Best Teas for Relaxation and Sleep|SLEEP TIPS",
+"How to Plan Healthy Meals|FOOD HABITS",
+"Why Rest Days Matter for Fitness|EXERCISE",
+"Signs You Need More Protein|FOOD HABITS",
+"How to Sleep Through the Night|SLEEP TIPS",
+"Why Your Mood Drops When Tired|MIND + BODY",
+"Healthy Lunch Ideas for Work|FOOD HABITS",
+"How to Improve Posture at Home|HEALTH TIPS",
+"Why You Get Leg Cramps at Night|SLEEP TIPS",
+"Benefits of a Daily Walk|EXERCISE",
+"How to Cut Sugar Without Suffering|FOOD HABITS",
+"Why Fresh Air Helps You Sleep|SLEEP TIPS",
+"30 Day Healthy Habits Challenge|HEALTHY HABITS"
 ];
 
-document.getElementById("posts").innerHTML = posts.slice().reverse().map(function(p){
-  return '<a class="card" href="'+p[3]+'"><img src="https://images.unsplash.com/'+p[4]+'?q=80&w=900&auto=format&fit=crop" alt="'+p[0]+'"><div><span>'+p[1]+'</span><h3>'+p[0]+'</h3><p>'+p[2]+'</p></div></a>';
+// 100 unique relevant images, one for each article above, same order.
+const images = [
+"1541781774459-bb2af2f05b55","1501139083538-0139583c060f","1490645935967-10de6ba17061","1519689680058-324335c77eba","1470252649378-9c29740c9fa8","1549007994-cb92caebd54b","1504674900247-0877df9cc836","1523362628745-0c100150b504","1476480862126-209bfaa8edc8","1517836357463-d25dfeac3438",
+"1493770348161-369560ae357d","1495474472287-4d71bcdd2085","1505693416388-ac5ce068fe85","1484723091739-30a097e8f929","1571019613454-1cb2f99b2d8b","1541544741938-0af808871cc0","1567016432779-094069958ea5","1441974231531-c6227db76b6e","1476224203421-9ac39bcb3327","1490474418585-ba9bad8fd0ea",
+"1442512595331-e89e73853f31","1546069901-ba9599a7e63c","1461896836934-ffe607ba8211","1512621776951-a57141f2eefd","1512941937669-90a1b58e7e9c","1506126613408-eca07ce68773","1540518614846-7eded433c457","1498837167922-ddd27525d352","1499209974431-9dddcece7f88","1494390248081-4e521a5940db",
+"1544367567-0f2fcb009e0b","1518310383802-640c2de311b2","1414235077428-338989a2e8c0","1545205597-3d9d02c29597","1574680096145-d05b474e2155","1467003909585-2f8a72700288","1470071459604-3b5ec3a7fe05","1499750310107-5fef28a66643","1544787219-7f47ccb76574","1484480974693-6ca0a78fb36b",
+"1533089860892-a7c6f0a88666","1500382017468-9049fed747ef","1511690743698-d9d85f2fbf38","1519681393784-d120267933ba","1540189549336-e6e99c629fe0","1500530855697-b586d89ba3ee","1437418747212-8d9709afab22","1571019614242-c5c5dee9f50b","1512058564366-18510be2db19","1519710164239-da123dc03ef4",
+"1522771739844-6a9f6d5f14af","1518611012118-696072aa579a","1551024506-0bccd828d307","1517838277536-f5f99be501cd","1542838132-92c53300491e","1507525428034-b723cf961d3e","1488190211105-8b0e65b80b4e","1565299624946-b28f40a0ae38","1552674605-db6ffd4facb5","1517248135467-4c7edcad34c4",
+"1508672019048-805c876b67e2","1518241353330-0f7941c2d9b5","1552196563-55cd4e45efb3","1544025162-d76694265947","1455619452474-d2be8b1e70cd","1559827260-dc66d52bef19","1595526114035-0d45ed16cfbf","1506784983877-45594efa4cbe","1576091160399-112ba8d25d1d","1424847651672-bf20a4b0982b",
+"1540420773420-3366772f4999","1494790108377-be9c29b29330","1488477181946-6428a0291777","1517963879433-6ad2b056d712","1606312619070-d48b4c652a52","1583454110551-21f2fa2afe61","1511690656952-a34342bb7c2f","1470337458703-46ad1756a187","1486312338219-ce68d2c6f44e","1616594039964-ae9021a400a0",
+"1544005313-94ddf0286df2","1568702846914-96b305d2aaeb","1558961363-fa8fdf82db35","1548839140-29a749e1cf4d","1599901860904-17e6ed7083a0","1466637574441-749b8f19452f","1414016642750-7fdd78dc33d9","1564890369478-c89ca6d9cde9","1556910103-1c02745aae4d","1591228127791-8e2eaef098d3",
+"1582722872445-44dc5f7e3c8f","1520206183501-b80df61043c7","1493836512294-502baa1986e2","1504754524776-8f4f37790ca0","1524758631624-e2822e304c36","1434608519344-49d79a73e1d5","1447752875215-b2761acb3c5d","1481391319762-47dff72954d9","1472214103451-9374bd1c798e","1534438327276-14e5300c3a48"
+];
+
+// Pehle 6 files ke asal naam, baaki title se khud ban jayenge.
+const fileNames = [
+"why-poor-sleep-makes-you-gain-belly-fat.html",
+"why-do-i-wake-up-at-3-am-every-night.html",
+"7-night-habits-that-stop-weight-loss.html",
+"how-to-fall-asleep-fast-9-tips-that-actually-work.html",
+"why-am-i-always-tired-after-8-hours-of-sleep.html",
+"why-you-crave-sugar-at-night.html"
+];
+
+function slug(title){
+  return title.toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"") + ".html";
+}
+
+document.getElementById("posts").innerHTML = articles
+.slice(0, PUBLISHED)
+.map(function(item, i){
+  const parts = item.split("|");
+  const title = parts[0], category = parts[1];
+  const file = fileNames[i] || slug(title);
+  return {title:title, category:category, file:file, img:images[i]};
+})
+.reverse()
+.map(function(p){
+  return '<a class="card" href="'+p.file+'"><img src="https://images.unsplash.com/photo-'+p.img+'?q=80&w=900&auto=format&fit=crop" alt="'+p.title+'"><div><span>'+p.category+'</span><h3>'+p.title+'</h3><p>Simple, practical tips that actually work.</p></div></a>';
 }).join("");
 </script>
 </body>
