@@ -51,21 +51,30 @@ footer a{color:#0f6b32;text-decoration:none;font-weight:bold}
 </footer>
 
 <script>
-// 100 unique images reserved for 100 articles.
-// Article 1 uses image 1, article 2 uses image 2, and so on.
-// No image is ever repeated.
+// Relevant image for each topic. The lock number makes every image unique.
+// Article 1 uses lock 1, article 2 uses lock 2, up to article 100 uses lock 100.
+function topicImage(topic, number){
+  return "https://loremflickr.com/900/600/" + topic + "?lock=" + number;
+}
+
+// 100 unique relevant images, ready for 100 articles.
+const imageTopics = [
+"sleep,bed","night,alarmclock","healthyfood,vegetables","sleep,bedroom","sunrise,morning",
+"water,glass","walking,nature","yoga,meditation","breakfast,healthy","running,exercise",
+"vegetables,salad","fruit,apple","gym,workout","tea,herbal","stretching,fitness",
+"sleep,pillow","healthyfood,bowl","cycling,outdoors","meditation,calm","smoothie,fruit"
+];
 const uniqueImages = Array.from({length:100}, function(_, i){
-  return "https://picsum.photos/seed/healthgetsmart" + (i + 1) + "/900/600";
+  return topicImage(imageTopics[i % imageTopics.length], i + 1);
 });
 
-// Published articles only. Add one new line here for each new article.
-// The image number must match the article number.
+// Published articles. Each one has its own relevant, unique image.
 const posts = [
-["Why Poor Sleep Makes You Gain Belly Fat","SLEEP + WEIGHT","Poor sleep raises hunger hormones and belly fat storage. Here is the simple fix.","why-poor-sleep-makes-you-gain-belly-fat.html", uniqueImages[0]],
-["Why Do I Wake Up at 3 AM Every Night?","SLEEP TIPS","Waking up at 3 AM is common and usually fixable. Here are the real causes.","why-do-i-wake-up-at-3-am-every-night.html", uniqueImages[1]],
-["7 Night Habits That Stop Weight Loss","WEIGHT LOSS","Small night habits can quietly block your weight loss. Fix these 7 first.","7-night-habits-that-stop-weight-loss.html", uniqueImages[2]],
-["How to Fall Asleep Fast: 9 Tips That Actually Work","SLEEP TIPS","Struggling to fall asleep? These 9 simple tips help you drift off faster.","how-to-fall-asleep-fast-9-tips-that-actually-work.html", uniqueImages[3]],
-["Why Am I Always Tired After 8 Hours of Sleep?","SLEEP TIPS","Sleeping 8 hours but still tired? Your sleep quality may be the problem.","why-am-i-always-tired-after-8-hours-of-sleep.html", uniqueImages[4]]
+["Why Poor Sleep Makes You Gain Belly Fat","SLEEP + WEIGHT","Poor sleep raises hunger hormones and belly fat storage. Here is the simple fix.","why-poor-sleep-makes-you-gain-belly-fat.html", topicImage("sleep,bed",1)],
+["Why Do I Wake Up at 3 AM Every Night?","SLEEP TIPS","Waking up at 3 AM is common and usually fixable. Here are the real causes.","why-do-i-wake-up-at-3-am-every-night.html", topicImage("night,alarmclock",2)],
+["7 Night Habits That Stop Weight Loss","WEIGHT LOSS","Small night habits can quietly block your weight loss. Fix these 7 first.","7-night-habits-that-stop-weight-loss.html", topicImage("healthyfood,vegetables",3)],
+["How to Fall Asleep Fast: 9 Tips That Actually Work","SLEEP TIPS","Struggling to fall asleep? These 9 simple tips help you drift off faster.","how-to-fall-asleep-fast-9-tips-that-actually-work.html", topicImage("sleep,bedroom",4)],
+["Why Am I Always Tired After 8 Hours of Sleep?","SLEEP TIPS","Sleeping 8 hours but still tired? Your sleep quality may be the problem.","why-am-i-always-tired-after-8-hours-of-sleep.html", topicImage("sunrise,morning",5)]
 ];
 
 document.getElementById("posts").innerHTML = posts.slice().reverse().map(function(p){
