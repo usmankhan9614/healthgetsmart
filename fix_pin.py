@@ -1,0 +1,5 @@
+﻿s = open('make_pins.py', encoding='utf-8').read()
+s = s.replace('d.ellipse([36, 36, 176, 176], fill=(5, 20, 17), outline=MINT, width=3)', 'logo = Image.open("logo-badge.png").convert("RGBA").resize((150, 150))')
+s = s.replace('d.text((106, 108), "H", font=font(76), fill=IVORY, anchor="mm")', 'im.paste(logo, (32, 32), logo)')
+open('make_pins.py', 'w', encoding='utf-8').write(s)
+print('done')
