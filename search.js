@@ -1,7 +1,7 @@
 (function(){
 var style=document.createElement('style');
 style.textContent=
-'#searchBtn{background:#0f6b32;color:#fff;border:none;border-radius:50%;width:40px;height:40px;font-size:17px;cursor:pointer;margin-left:16px;vertical-align:middle}'+
+'#searchBtn{background:#0f6b32;color:#fff;border:2px solid #7ee2a8;border-radius:999px;height:44px;padding:0 20px;font-size:16px;font-weight:bold;cursor:pointer;margin-left:16px;vertical-align:middle;display:inline-flex;align-items:center;gap:8px;box-shadow:0 4px 14px rgba(0,0,0,.35)}'+
 '#searchBox{display:none;position:fixed;top:84px;left:50%;transform:translateX(-50%);width:min(560px,92vw);background:#fff;border-radius:18px;box-shadow:0 18px 50px rgba(0,0,0,.25);padding:16px;z-index:999}'+
 '#searchInput{width:100%;padding:14px 16px;font-size:16px;border:2px solid #0f6b32;border-radius:12px;outline:none;box-sizing:border-box}'+
 '#searchResults{max-height:55vh;overflow:auto;margin-top:10px}'+
@@ -13,7 +13,7 @@ document.head.appendChild(style);
 var nav=document.querySelector('header nav');
 if(!nav)return;
 var btn=document.createElement('button');
-btn.id='searchBtn';btn.innerHTML='🔍';btn.title='Search articles';
+btn.id='searchBtn';btn.innerHTML='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>Search';btn.title='Search articles';
 nav.appendChild(btn);
 
 var box=document.createElement('div');
