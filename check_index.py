@@ -1,4 +1,4 @@
-﻿s = open('index.html', encoding='utf-8').read()
-i = s.find('const images')
-j = s.find('];', i)
-print(s[j:j+3000])
+﻿import re
+s = open('index.html', encoding='utf-8').read()
+m = re.search(r'<style.*?>(.*?)</style>', s, re.S)
+print(m.group(1))

@@ -1,0 +1,5 @@
+﻿s = open('carousel.js', encoding='utf-8').read()
+s = s.replace("color:rgba(255,255,255,.82)", "color:rgba(255,255,255,.85)!important")
+s = s.replace("#carCount{position:absolute;top:18px;right:18px", "#carCount{position:absolute;top:18px;left:18px")
+open('carousel.js', 'w', encoding='utf-8').write(s)
+print('theek ho gaya')
